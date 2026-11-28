@@ -113,15 +113,11 @@ As ilustrações abaixo representam o conceito visual e os principais fluxos do 
 
 ### Visão geral
 
-![Ilustração do dashboard do Rision Studio](docs/images/dashboard.svg)
-
-### Gestão de publicações — Kanban
-
-![Ilustração do quadro de produção](docs/images/kanban.svg)
+![Ilustração do dashboard do Rision Studio](images/paginicial.png)
 
 ### Calendário editorial
 
-![Ilustração do calendário editorial](docs/images/calendario.svg)
+![Ilustração do calendário editorial](images/dash.png)
 
 ## Experiência do usuário e design
 
