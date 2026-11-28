@@ -107,6 +107,22 @@ A proposta não é substituir a avaliação humana, mas facilitar a identificaç
 
 Incluí uma área de referência para reunir orientações visuais e facilitar a consistência na produção de materiais de comunicação.
 
+## Interface do sistema
+
+As ilustrações abaixo representam o conceito visual e os principais fluxos do Rision Studio. Foram preparadas exclusivamente para o portfólio, sem dados operacionais ou informações de acesso.
+
+### Visão geral
+
+![Ilustração do dashboard do Rision Studio](docs/images/dashboard.svg)
+
+### Gestão de publicações — Kanban
+
+![Ilustração do quadro de produção](docs/images/kanban.svg)
+
+### Calendário editorial
+
+![Ilustração do calendário editorial](docs/images/calendario.svg)
+
 ## Experiência do usuário e design
 
 O design foi um dos pontos aos quais dediquei mais atenção durante a evolução do projeto. Busquei construir uma interface que transmitisse profissionalismo sem comprometer a facilidade de utilização.
