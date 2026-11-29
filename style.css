@@ -162,3 +162,30 @@ body.locked>aside,body.locked>main{visibility:hidden} .login-gate{position:fixed
  .kpi{padding:11px}
 }
 @media(prefers-reduced-motion:reduce){aside#workspaceNav,#mobileShade{transition:none}}
+
+/* V8.2: compact working lists and accessible direct actions */
+.task-create{border:1px solid var(--line);border-radius:10px;margin:12px 0;padding:10px 12px}
+.task-create summary{cursor:pointer;font-weight:650;color:var(--accent);padding:5px}
+.task-create[open] form{margin-top:14px}
+.work-toolbar{margin:14px 0 8px}
+.work-toolbar .filters{margin-top:12px}
+.task-mobile-card label{margin:0}
+.postcard .refbutton{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--line);padding:6px 10px;border-radius:8px;font-size:12px}
+.script-preview{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+#workDialog .dialoghead h2{overflow-wrap:anywhere;min-width:0}
+@media(max-width:850px){
+ .task-create summary{min-height:44px;display:flex;align-items:center}
+ .work-toolbar>.actions{display:grid;grid-template-columns:1fr 1fr}
+ .work-toolbar .filters{grid-template-columns:1fr}
+ .task-mobile-card .postactions,.postcard .postactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:8px}
+ .postcard .postactions button,.postcard .refbutton{min-height:44px;font-size:13px;text-align:center;padding:8px 6px}
+ .postcard select{min-height:44px;font-size:16px}
+ .postcard{gap:12px}
+ .postcard h3{font-size:16px}
+ .postcard p,.postcard small{font-size:12px}
+ #workDialog{width:calc(100vw - 20px);max-width:560px;max-height:calc(100dvh - 24px);padding:18px;overflow:auto;overscroll-behavior:contain;margin:auto}
+ #workDialog .dialoghead{position:sticky;top:-18px;padding:12px 0;background:white;z-index:2}
+ #workDialog .dialoghead button{min-width:44px;min-height:44px}
+ #workDialog .actions{position:sticky;bottom:-18px;padding:12px 0;background:white}
+ #workDialog .actions button{min-height:44px;flex:1}
+}
